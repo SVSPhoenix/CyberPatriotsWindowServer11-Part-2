@@ -1,3 +1,3 @@
 @echo off
-PowerShell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0CyberPatriot-Hardener.ps1"
+PowerShell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0BathedInRaysOfGold.ps1"
 pause
